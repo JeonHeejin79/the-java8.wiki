@@ -20,7 +20,8 @@
  - UnaryOperator<T>
  - BinaryOperator<T>
 
-`/*
+`java
+/*
 * 함수형 인터페이스
 * 1.함수형 인터페이스
 *
